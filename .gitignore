@@ -1,0 +1,14 @@
+# Generic
+.DS_Store
+*.log
+node_modules/
+dist/
+
+# Shopify
+.env
+.shopify-cli
+.shopify/
+config/settings_data.json
+assets/checkout.css
+assets/checkout.scss
+SHOPIFY_COMMANDS.md

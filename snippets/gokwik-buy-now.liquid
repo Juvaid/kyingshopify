@@ -1,0 +1,32 @@
+<script>
+function handleButtonClick() {
+  var button = document.getElementById('gokwik-buy-now');
+  var loader = button.querySelector('.loader');
+  var content = button.querySelector('.btn-text');
+  // var icons = button.querySelector('.pay-opt-icon');
+  
+  // Hide content and icons, show loader
+  content.style.display = 'none';
+  // icons.style.display = 'none';
+  loader.style.display = 'inline-block';
+   window.addCartBuyNow();
+  setTimeout(function() {
+    loader.style.display = 'none';
+    content.style.display = 'flex';
+    // icons.style.display = 'flex';
+  }, 5000); // 2 seconds delay
+}
+</script>
+
+
+<button type="button" class="button"  onclick="handleButtonClick()" id="gokwik-buy-now">
+  <span class="btn-text" >
+                <span>Buy Now</span>
+           
+            </span>
+
+  <div class="loader"></div>
+</button>  
+ 
+
+

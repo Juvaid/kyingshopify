@@ -1,0 +1,135 @@
+<style>
+  .loader {
+  display: none; 
+    width: 35px;
+    height: 35px;
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid black;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+  
+.gokwik-checkout {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: end;
+  margin-bottom: 10px;
+}
+.gokwik-checkout button {
+  max-width:100%;
+  width: 100%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #12878f;
+  position: relative;
+  margin: 0;
+cursor: pointer;
+  border-radius: 15px;
+  padding: 5px 10px;
+  height:59px;
+}
+#gokwik-buy-now.disabled, .gokwik-disabled{
+  opacity:0.5;
+  cursor: not-allowed;
+  }
+  .gokwik-checkout button:focus {
+  outline: none;
+}
+.gokwik-checkout button > span {
+  display: flex;
+}
+.gokwik-checkout button > span.btn-text {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  align-items: flex-start;
+}
+.gokwik-checkout button > span.btn-text > span:last-child {
+	padding-top: 2px;
+    font-size: 10px;
+    line-height: 10px;
+    text-transform: initial;
+}
+.gokwik-checkout button > span.btn-text > span:first-child {
+   font-size: 16px;
+}
+.gokwik-checkout button > span.pay-opt-icon img:first-child {
+  margin-right: 10px;
+  margin-left: 10px;
+}
+/*   Additional */
+.quick-buy-drawer__info .gokwik-checkout button{
+ height:46.4px;
+}
+@media(max-width:699px){
+  .shopify-payment-button {
+    width: 100%;
+}
+  .buy-buttons {
+    display: flex!important;
+    flex-direction: column!important;
+}
+  .quick-buy-drawer .gokwik-checkout button {
+    height: 40px!important;
+}
+  .quick-buy-drawer .gokwik-checkout button > span.btn-text > span:first-child {
+    font-size: 12px!important;
+}
+.quick-buy-drawer__info a.button.button--secondary{
+  width: 100%;
+}
+button.button.button--xl.button--secondary {
+    width: 100%;
+}
+  .gokwik-checkout button {
+  height:54.4px;
+}
+  a.button.button--xl.button--secondary {
+    width: 100%;
+}
+  .gokwik-checkout button > span.btn-text > span:first-child {
+   font-size: 14px;
+}
+  
+ #gokwik-buy-now {
+   font-size: 14px!important;
+       height: 54.4px!important;
+ }
+}
+
+
+
+
+
+ 
+
+ #gokwik-buy-now {
+   background: #12878f;
+   width: 100%;
+   color: white;
+   cursor: pointer;
+   line-height: 1;
+   border: none;
+   padding: 15px 10px;
+   font-size: 16px;
+    margin-bottom: 10px;
+   position:relative;
+       height: 59px;
+ }
+
+</style> 
